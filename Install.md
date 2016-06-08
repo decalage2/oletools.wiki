@@ -13,7 +13,7 @@ To use oletools as command-line tools
 -------------------------------------
 
 To use python-oletools from the command line as analysis tools, you may simply 
-[download the latest zip/tar.gz archive](https://github.com/decalage2/oletools/releases)
+[download the latest release archive](https://github.com/decalage2/oletools/releases)
 and extract the files into the directory of your choice.
 
 You may also download the [latest development version](https://github.com/decalage2/oletools/archive/master.zip) with the most recent features.

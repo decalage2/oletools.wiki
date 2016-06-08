@@ -10,15 +10,17 @@ It is part of the [python-oletools](http://www.decalage.info/python/oletools) pa
 
 ## Usage
 
-	:::text
-    Usage: oledir.py <filename>
+```text
+Usage: oledir.py <filename>
+```
 
 ### Examples
 
 Scan a single file:
 
-    :::text
-    oledir.py file.doc
+```text
+oledir.py file.doc
+```
     
 ![](oledir.png)
 

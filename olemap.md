@@ -9,15 +9,17 @@ It is part of the [python-oletools](http://www.decalage.info/python/oletools) pa
 
 ## Usage
 
-	:::text
-    Usage: olemap.py <filename>
+```text
+Usage: olemap.py <filename>
+```
 
 ### Examples
 
 Scan a single file:
 
-    :::text
-    olemap.py file.doc
+```text
+olemap.py file.doc
+```
     
 ![](olemap1.png)
 

@@ -9,9 +9,9 @@ It is part of the [python-oletools](http://www.decalage.info/python/oletools) pa
 
 ## Usage
 
-	:::text
-    TODO
-
+```text
+TODO
+```
 
 --------------------------------------------------------------------------
     

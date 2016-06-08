@@ -8,8 +8,9 @@ It is part of the [python-oletools](http://www.decalage.info/python/oletools) pa
 
 ## Usage
 
-	:::text
-	olemeta.py <file>
+```text
+olemeta.py <file>
+```
 
 ### Example
 
