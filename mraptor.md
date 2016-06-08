@@ -52,7 +52,7 @@ mraptor.py malicious_file.xls.zip -z infected
 Scan a collection of files stored in a folder:
 
 ```text
-    mraptor.py "MalwareZoo/VBA/*"
+mraptor.py "MalwareZoo/VBA/*"
 ```
 
 **Important**: on Linux/MacOSX, always add double quotes around a file name when you use
