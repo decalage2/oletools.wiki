@@ -1,9 +1,14 @@
 mraptor (MacroRaptor)
 =====================
 
-mraptor is a script to detect malicious VBA Macros.
+mraptor is a tool designed to detect most malicious VBA Macros using
+generic heuristics. Unlike antivirus engines, it does not rely on signatures.
 
-It can be used either as a command-line tool, or as a python module from your own applications.
+For more information about mraptor's detection algorithm, see the article
+[How to detect most malicious macros without an antivirus](http://www.decalage.info/mraptor).
+
+mraptor can be used either as a command-line tool, or as a python module
+from your own applications.
 
 It is part of the [python-oletools](http://www.decalage.info/python/oletools) package.
 
