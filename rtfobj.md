@@ -6,7 +6,9 @@ in RTF files, such as OLE objects. It can also detect OLE Package objects,
 and extract the embedded files.
 
 Since v0.50, rtfobj contains a custom RTF parser that has been designed to
-match MS Word's behaviour, in order to handle obfuscated RTF files.
+match MS Word's behaviour, in order to handle obfuscated RTF files. See my
+article ["Anti-Analysis Tricks in Weaponized RTF"](http://decalage.info/rtf_tricks)
+for some concrete examples.
 
 rtfobj can be used as a Python library or a command-line tool.
 
