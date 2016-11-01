@@ -42,7 +42,7 @@ pip install -U oletools
 ```
 
 **Important**: Since version 0.50, pip will automatically create convenient command-line scripts
-to run all the oletools from any directory.
+to run all the oletools from any directory: olevba, mraptor, oleid, rtfobj, etc.
 
 
 How to install the latest development version
@@ -54,13 +54,13 @@ you may also use pip:
 ### Linux, Mac OSX, Unix
 
 ```text
-sudo -H pip install https://github.com/decalage2/oletools/archive/master.zip
+sudo -H pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
 
 ### Windows
 
 ```text
-pip install https://github.com/decalage2/oletools/archive/master.zip
+pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
 
 How to install offline - Computer without Internet access
