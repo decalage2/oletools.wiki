@@ -1,7 +1,18 @@
 Python-oletools Changelog
 =========================
 
-- **2016-11-01 v0.50**: all oletools now support python 2 and 3.
+- **2017-06-29 v0.51**: 
+    - added the [oletools cheatsheet](https://github.com/decalage2/oletools/blob/master/cheatsheet/oletools_cheatsheet.pdf)
+    - improved [rtfobj](https://github.com/decalage2/oletools/wiki/rtfobj) to handle malformed RTF files, detect vulnerability CVE-2017-0199
+    - olevba: improved deobfuscation and Mac files support
+    - [mraptor](https://github.com/decalage2/oletools/wiki/mraptor): added more ActiveX macro triggers
+    - added [DocVarDump.vba](https://github.com/decalage2/oletools/blob/master/oletools/DocVarDump.vba) to dump document variables using Word
+    - olemap: can now detect and extract [extra data at end of file](http://decalage.info/en/ole_extradata), improved display
+    - oledir, olemeta, oletimes: added support for zip files and wildcards
+    - many [bugfixes](https://github.com/decalage2/oletools/milestone/3?closed=1) in all the tools
+    - improved Python 2+3 support
+    
+- 2016-11-01 v0.50: all oletools now support python 2 and 3.
     - olevba: several bugfixes and improvements.
     - mraptor: improved detection, added mraptor_milter for Sendmail/Postfix integration.
     - rtfobj: brand new RTF parser, obfuscation-aware, improved display, detect
