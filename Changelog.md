@@ -1,7 +1,13 @@
 Python-oletools Changelog
 =========================
 
-- **2017-06-29 v0.51**: 
+- **2018-02-18 v0.52**:
+    - New tool [msodde](https://github.com/decalage2/oletools/wiki/msodde) to detect and extract DDE links from MS Office files, RTF and CSV;
+    - Fixed bugs in olevba, rtfobj and olefile, to better handle malformed/obfuscated files;
+    - Performance improvements in olevba and rtfobj;
+    - VBA form parsing in olevba;
+    - Office 2007+ support in oleobj.
+- 2017-06-29 v0.51:
     - added the [oletools cheatsheet](https://github.com/decalage2/oletools/blob/master/cheatsheet/oletools_cheatsheet.pdf)
     - improved [rtfobj](https://github.com/decalage2/oletools/wiki/rtfobj) to handle malformed RTF files, detect vulnerability CVE-2017-0199
     - olevba: improved deobfuscation and Mac files support
