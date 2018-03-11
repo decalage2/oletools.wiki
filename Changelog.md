@@ -1,6 +1,8 @@
 Python-oletools Changelog
 =========================
 
+- **2018-03-11 v0.52.2**:
+    - Fixed issue #265 (error when installing on Python 3)
 - **2018-02-18 v0.52**:
     - New tool [msodde](https://github.com/decalage2/oletools/wiki/msodde) to detect and extract DDE links from MS Office files, RTF and CSV;
     - Fixed bugs in olevba, rtfobj and olefile, to better handle malformed/obfuscated files;
