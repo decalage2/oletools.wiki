@@ -1,9 +1,10 @@
 msodde
 ======
 
-msodde is a script to parse MS Office documents (e.g. Word, Excel, RTF), to detect and extract **DDE links** such as 
+msodde is a script to parse MS Office documents (e.g. Word, Excel, RTF, XML), to detect and extract **DDE links** such as 
 **DDEAUTO**, that have been used to run malicious commands to deliver malware.
-For Word documents, it can also extract all the other fields, and identify suspicious ones.
+It also supports CSV files, which may contain Excel formulas to run executable files using DDE (technique known as "CSV injection").
+For Word documents, it can extract all the other fields, and identify suspicious ones.
 
 Supported formats:
 - Word 97-2003 (.doc, .dot), Word 2007+ (.docx, .dotx, .docm, .dotm)
@@ -31,6 +32,11 @@ It is part of the [python-oletools](http://www.decalage.info/python/oletools) pa
 - https://pwndizzle.blogspot.nl/2017/03/office-document-macros-ole-actions-dde.html
 - https://sensepost.com/blog/2017/macro-less-code-exec-in-msword/
 - http://staaldraad.github.io/2017/10/23/msword-field-codes/
+- https://xorl.wordpress.com/2017/12/11/microsoft-excel-csv-code-execution-injection-method/
+- http://georgemauer.net/2017/10/07/csv-injection.html
+- http://blog.7elements.co.uk/2013/01/cell-injection.html
+- https://appsecconsulting.com/blog/csv-formula-injection
+- https://www.owasp.org/index.php/CSV_Injection
 
 ## Usage
 
