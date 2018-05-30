@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2018-05-18 v0.53**:
+- **2018-05-30 v0.53**:
     - olevba and mraptor can now parse Word/PowerPoint 2007+ pure XML files (aka Flat OPC format)
     - improved support for VBA forms in olevba (oleform)
     - rtfobj now displays the CLSID of OLE objects, which is the best way to identify them. Known-bad CLSIDs such as MS Equation Editor are highlighted in red.
