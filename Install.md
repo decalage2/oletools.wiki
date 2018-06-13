@@ -1,18 +1,12 @@
-How to Download and Install python-oletools
-===========================================
+How to Download and Install oletools
+====================================
 
 Pre-requisites
 --------------
 
 The recommended Python version to run oletools is **Python 2.7**.
-Python 2.6 is also supported, but as it is not tested as often as 2.7, some features
+Python 3.x is also supported, but as it is not tested as often as 2.7, some features
 might not work as expected.
-
-Since oletools v0.50, thanks to contributions by [@Sebdraven](https://twitter.com/Sebdraven),
-most tools can also run with **Python 3.x**. As this is quite new, please
-[report any issue]((https://github.com/decalage2/oletools/issues)) you may encounter.
-
-
 
 Recommended way to Download+Install/Update oletools: pip
 --------------------------------------------------------
@@ -67,7 +61,7 @@ How to install offline - Computer without Internet access
 ---------------------------------------------------------
 
 First, download the oletools archive on a computer with Internet access:
-* Latest stable version: from https://github.com/decalage2/oletools/releases
+* Latest stable version: from https://pypi.org/project/oletools/ or https://github.com/decalage2/oletools/releases
 * Development version: https://github.com/decalage2/oletools/archive/master.zip
 
 Copy the archive file to the target computer.
