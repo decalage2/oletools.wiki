@@ -1,6 +1,10 @@
 Python-oletools Changelog
 =========================
 
+- **2018-06-13 v0.53.1**:
+    - rtfobj: fixed issue #316, whitespace after \bin on Python 3
+    - olevba3: fixed #320, chr instead of unichr on python 3
+    - olevba3: fixed #322, import reduce from functools
 - **2018-05-30 v0.53**:
     - olevba and mraptor can now parse Word/PowerPoint 2007+ pure XML files (aka Flat OPC format)
     - improved support for VBA forms in olevba (oleform)
