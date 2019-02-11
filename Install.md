@@ -51,11 +51,16 @@ you may also use pip:
 sudo -H pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
 
+Note: to install it for Python 3, you may need to use **pip3** instead of pip
+
 ### Windows
 
 ```text
 pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
+
+Note: to install it for Python 3, you may need to use **pip3** instead of pip, and to run the command in a cmd window with Administrator privileges.
+
 
 How to install offline - Computer without Internet access
 ---------------------------------------------------------
