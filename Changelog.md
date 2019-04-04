@@ -1,6 +1,18 @@
 Python-oletools Changelog
 =========================
 
+- **2019-04-04 v0.54**:
+    - olevba, msodde: added support for encrypted MS Office files 
+    - olevba: added detection and extraction of XLM/XLF Excel 4 macros (thanks to plugin_biff from Didier Stevens' oledump)
+    - olevba, mraptor: added detection of VBA running Excel 4 macros
+    - olevba: detect and display special characters such as backspace
+    - olevba: colorized output showing suspicious keywords in the VBA code
+    - olevba, mraptor: full Python 3 compatibility, no separate olevba3/mraptor3 anymore
+    - olevba: improved handling of code pages and unicode
+    - olevba: fixed a false-positive in VBA macro detection
+    - rtfobj: improved OLE Package handling, improved Equation object detection
+    - oleobj: added detection of external links to objects in OpenXML
+    - replaced third party packages by PyPI dependencies
 - **2018-06-13 v0.53.1**:
     - rtfobj: fixed issue #316, whitespace after \bin on Python 3
     - olevba3: fixed #320, chr instead of unichr on python 3

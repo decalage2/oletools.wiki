@@ -23,6 +23,12 @@ run the following command in a shell:
 sudo -H pip install -U oletools
 ```
 
+To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
+```text
+sudo -H pip install -U msoffcrypto-tool
+```
+
+
 **Important**: Since version 0.50, pip will automatically create convenient command-line scripts
 in /usr/local/bin to run all the oletools from any directory.
 
@@ -33,6 +39,13 @@ run the following command in a cmd window:
 
 ```text
 pip install -U oletools
+```
+
+**Note**: with Python 3, you may need to open a cmd window with Administrator privileges in order to run pip.
+
+To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
+```text
+pip install -U msoffcrypto-tool
 ```
 
 **Important**: Since version 0.50, pip will automatically create convenient command-line scripts
@@ -53,6 +66,11 @@ sudo -H pip install -U https://github.com/decalage2/oletools/archive/master.zip
 
 Note: to install it for Python 3, you may need to use **pip3** instead of pip
 
+To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
+```text
+sudo -H pip install -U msoffcrypto-tool
+```
+
 ### Windows
 
 ```text
@@ -60,6 +78,11 @@ pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
 
 Note: to install it for Python 3, you may need to use **pip3** instead of pip, and to run the command in a cmd window with Administrator privileges.
+
+To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
+```text
+pip install -U msoffcrypto-tool
+```
 
 
 How to install offline - Computer without Internet access
