@@ -4,9 +4,9 @@ How to Download and Install oletools
 Pre-requisites
 --------------
 
-The recommended Python version to run oletools is **Python 2.7**.
-Python 3.x is also supported, but as it is not tested as often as 2.7, some features
-might not work as expected.
+The recommended Python version to run oletools is the latest **Python 3.x** (3.7 for now). 
+Python 2.7 is still supported, but as it will become end of life in 2020 (see https://pythonclock.org/), it is highly
+recommended to switch to Python 3 now.
 
 Recommended way to Download+Install/Update oletools: pip
 --------------------------------------------------------
@@ -23,7 +23,9 @@ run the following command in a shell:
 sudo -H pip install -U oletools
 ```
 
-To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
+Replace `pip` by `pip3` or `pip2` to install on a specific Python version.
+
+**New in v0.54:** To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
 ```text
 sudo -H pip install -U msoffcrypto-tool
 ```
@@ -41,9 +43,17 @@ run the following command in a cmd window:
 pip install -U oletools
 ```
 
-**Note**: with Python 3, you may need to open a cmd window with Administrator privileges in order to run pip.
+Replace `pip` by `pip3` or `pip2` to install on a specific Python version.
 
-To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
+**Note**: with Python 3, you may need to open a cmd window with Administrator privileges in order to run pip 
+and install for all users. If that is not possible, you may also install only for the current user 
+by adding the `--user` option:
+
+```text
+pip3 install -U --user oletools
+```
+
+**New in v0.54:** To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
 ```text
 pip install -U msoffcrypto-tool
 ```
@@ -64,9 +74,9 @@ you may also use pip:
 sudo -H pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
 
-Note: to install it for Python 3, you may need to use **pip3** instead of pip
+Replace `pip` by `pip3` or `pip2` to install on a specific Python version.
 
-To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
+**New in v0.54:** To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
 ```text
 sudo -H pip install -U msoffcrypto-tool
 ```
@@ -77,9 +87,17 @@ sudo -H pip install -U msoffcrypto-tool
 pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
 
-Note: to install it for Python 3, you may need to use **pip3** instead of pip, and to run the command in a cmd window with Administrator privileges.
+Replace `pip` by `pip3` or `pip2` to install on a specific Python version.
 
-To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
+**Note**: with Python 3, you may need to open a cmd window with Administrator privileges in order to run pip 
+and install for all users. If that is not possible, you may also install only for the current user 
+by adding the `--user` option:
+
+```text
+pip3 install -U --user https://github.com/decalage2/oletools/archive/master.zip
+```
+
+**New in v0.54:** To enable the decryption of encrypted documents, you also need to install the msoffcrypto-tool package:
 ```text
 pip install -U msoffcrypto-tool
 ```
