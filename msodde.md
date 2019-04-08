@@ -41,7 +41,9 @@ It is part of the [python-oletools](http://www.decalage.info/python/oletools) pa
 ## Usage
 
 ```text
-usage: msodde [-h] [-j] [--nounquote] [-l LOGLEVEL] [-d] [-f] [-a] FILE
+usage: msodde.py [-h] [-j] [--nounquote] [-l LOGLEVEL] [-p PASSWORD] [-d] [-f]
+                 [-a]
+                 FILE
 
 positional arguments:
   FILE                  path of the file to be analyzed
@@ -53,6 +55,9 @@ optional arguments:
   -l LOGLEVEL, --loglevel LOGLEVEL
                         logging level debug/info/warning/error/critical
                         (default=warning)
+  -p PASSWORD, --password PASSWORD
+                        if encrypted office files are encountered, try
+                        decryption with this password. May be repeated.
 
 Filter which OpenXML field commands are returned:
   Only applies to OpenXML (e.g. docx) and rtf, not to OLE (e.g. .doc). These
@@ -63,6 +68,8 @@ Filter which OpenXML field commands are returned:
   -f, --filter          Return all fields except harmless ones
   -a, --all-fields      Return all fields, irrespective of their contents
 ```
+
+**New in v0.54:** the -p option can now be used to decrypt encrypted documents using the provided password(s).
 
 ### Examples
 
