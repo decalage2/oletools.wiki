@@ -1,6 +1,8 @@
 Python-oletools Changelog
 =========================
 
+- **2019-04-09 v0.54.1**:
+    - olevba: decompress_stream now accepts both bytes and bytearray (fixes #422)
 - **2019-04-04 v0.54**:
     - olevba, msodde: added support for encrypted MS Office files 
     - olevba: added detection and extraction of XLM/XLF Excel 4 macros (thanks to plugin_biff from Didier Stevens' oledump)
