@@ -1,6 +1,8 @@
 Python-oletools Changelog
 =========================
 
+- **2019-04-20 v0.54.2**:
+    - olevba: initialize VBA_Parser.xlm_macros (fixes #433)
 - **2019-04-09 v0.54.1**:
     - olevba: decompress_stream now accepts both bytes and bytearray (fixes #422)
 - **2019-04-04 v0.54**:
