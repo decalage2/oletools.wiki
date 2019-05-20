@@ -1,7 +1,9 @@
 Python-oletools Changelog
 =========================
 
-- **2019-04-20 v0.54.2**:
+- **2019-05-20 v0.54.2**:
+    - plugin_biff: fixed issues #428 and #444, improved Python 3 support
+    - olevba, msodde, crypto: improved handling of encrypted files (PR #441)
     - olevba: initialize VBA_Parser.xlm_macros (fixes #433)
 - **2019-04-09 v0.54.1**:
     - olevba: decompress_stream now accepts both bytes and bytearray (fixes #422)
