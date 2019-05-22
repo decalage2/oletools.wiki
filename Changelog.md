@@ -2,6 +2,7 @@ Python-oletools Changelog
 =========================
 
 - **2019-05-22 v0.54.2**:
+    - msoffcrypto-tool is now a required dependency (simplified install)
     - plugin_biff: fixed issues #428, #434 and #444, improved Python 3 support
     - olevba, msodde, crypto: improved handling of encrypted files (PR #441)
     - olevba: initialize VBA_Parser.xlm_macros (fixes #433)
