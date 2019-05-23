@@ -7,6 +7,8 @@ Python-oletools Changelog
     - olevba, msodde, crypto: improved handling of encrypted files (PR #441)
     - olevba: initialize VBA_Parser.xlm_macros (fixes #433)
     - various fixes (PR #446)
+    - olevba and msodde now handle documents encrypted with common passwords such
+      as 123, 1234, 4321, 12345, 123456, VelvetSweatShop automatically.
 - **2019-04-09 v0.54.1**:
     - olevba: decompress_stream now accepts both bytes and bytearray (fixes #422)
 - **2019-04-04 v0.54**:
