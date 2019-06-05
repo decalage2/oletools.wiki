@@ -1,6 +1,11 @@
 Python-oletools Changelog
 =========================
 
+- **2019-06-05 v0.55**:
+    - VBA Stomping detection
+    - integrated pcodedmp to extract and disassemble P-code
+    - detection of suspicious keywords and IOCs in P-code
+    - new option --pcode to display P-code disassembly
 - **2019-05-22 v0.54.2**:
     - msoffcrypto-tool is now a required dependency (simplified install)
     - plugin_biff: fixed issues #428, #434 and #444, improved Python 3 support
