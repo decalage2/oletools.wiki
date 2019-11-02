@@ -2,10 +2,12 @@ Python-oletools Changelog
 =========================
 
 - **2019-10-10 v0.55** (currently in development):
-    - VBA Stomping detection
-    - integrated pcodedmp to extract and disassemble P-code
-    - detection of suspicious keywords and IOCs in P-code
-    - new option --pcode to display P-code disassembly
+    - olevba:
+        - VBA Stomping detection
+        - integrated pcodedmp to extract and disassemble P-code
+        - detection of suspicious keywords and IOCs in P-code
+        - new option --pcode to display P-code disassembly
+        - improved detection of auto execution triggers
     - better handling of unicode for systems with locale that does not support UTF-8, e.g. LANG=C (PR #365)
     - tests: test files can now be encrypted, to avoid antivirus alerts (PR #217, issue #215)
 - **2019-05-22 v0.54.2**:
