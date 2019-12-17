@@ -1,6 +1,10 @@
 Python-oletools Changelog
 =========================
 
+- **2019-12-16 v0.55.2**:
+    -  rtfobj: 
+        - removed "\rtf" from the list of destination control words (issue #522)
+        - fixed process_file to detect Equation class (issue #525)
 - **2019-12-03 v0.55**:
     - olevba:
         - added support for SLK files and XLM macro extraction from SLK
