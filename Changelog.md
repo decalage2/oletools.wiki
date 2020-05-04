@@ -1,14 +1,16 @@
 Python-oletools Changelog
 =========================
 
-- **2020-01-31 v0.56**:
+- **2020-05 v0.56 (under development)**:
     - olevba/mraptor:
         - added detection of trigger _OnConnecting
     - olevba:
-        - improved MHT detection
-        - added --no-xlm option to disable Excel 4/XLM macros parsing
-    - oleform:
-        - improved form parsing 
+        - updated plugin_biff to v0.0.11 to improve Excel 4/XLM macros parsing
+        - improved MHT detection (PR #532)
+        - added --no-xlm option to disable Excel 4/XLM macros parsing (PR #532)
+    - oleform: improved form parsing (PR #532)
+    - oleobj: "Ole10Native" is now case insensitive (issue #541)
+    - clsid: added PDF (issue #552)
 - **2019-12-16 v0.55.2**:
     -  rtfobj: 
         - removed "\rtf" from the list of destination control words (issue #522)
