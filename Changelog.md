@@ -1,11 +1,11 @@
 Python-oletools Changelog
 =========================
 
-- **2020-05-19 v0.56 (under development)**:
+- **2020-05-25 v0.56 (under development)**:
     - olevba/mraptor:
         - added detection of trigger _OnConnecting
     - olevba:
-        - updated plugin_biff to v0.0.12 to improve Excel 4/XLM macros parsing
+        - updated plugin_biff to v0.0.15 to improve Excel 4/XLM macros parsing
         - improved MHT detection (PR #532)
         - added --no-xlm option to disable Excel 4/XLM macros parsing (PR #532)
     - oleform: improved form parsing (PR #532)
