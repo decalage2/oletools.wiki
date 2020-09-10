@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2020-09-03 v0.56 (under development)**:
+- **2020-09-10 v0.56 (under development)**:
     - olevba/mraptor:
         - added detection of trigger _OnConnecting
     - olevba:
@@ -13,6 +13,7 @@ Python-oletools Changelog
     - oleform: improved form parsing (PR #532)
     - oleobj: "Ole10Native" is now case insensitive (issue #541)
     - clsid: added PDF (issue #552), Microsoft Word Picture (issue #571)
+    - ppt_parser: fixed bug on Python 3 (issues #177, #607, PR #450)
 - **2019-12-16 v0.55.2**:
     -  rtfobj:
         - removed "\rtf" from the list of destination control words (issue #522)
