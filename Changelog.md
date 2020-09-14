@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2020-09-10 v0.56 (under development)**:
+- **2020-09-14 v0.56 (under development)**:
     - olevba/mraptor:
         - added detection of trigger _OnConnecting
     - olevba:
@@ -10,6 +10,7 @@ Python-oletools Changelog
         - added --no-xlm option to disable Excel 4/XLM macros parsing (PR #532)
         - fixed bug when decompressing raw chunks in VBA (issue #575)
         - fixed bug with email package due to monkeypatch for MHT parsing (issue #602, PR #604)
+        - fixed option --relaxed (issue #596, PR #595)
     - oleform: improved form parsing (PR #532)
     - oleobj: "Ole10Native" is now case insensitive (issue #541)
     - clsid: added PDF (issue #552), Microsoft Word Picture (issue #571)
