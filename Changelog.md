@@ -11,6 +11,9 @@ Python-oletools Changelog
         - fixed bug when decompressing raw chunks in VBA (issue #575)
         - fixed bug with email package due to monkeypatch for MHT parsing (issue #602, PR #604)
         - fixed option --relaxed (issue #596, PR #595)
+        - enabled relaxed mode by default (issues #477, #593)
+        - fixed detect_vba_macros to always return VBA code as
+          unicode on Python 3 (issues  #455, #477, #587, #593)
     - oleform: improved form parsing (PR #532)
     - oleobj: "Ole10Native" is now case insensitive (issue #541)
     - clsid: added PDF (issue #552), Microsoft Word Picture (issue #571)
