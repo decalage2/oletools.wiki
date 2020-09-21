@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2020-09-14 v0.56 (under development)**:
+- **2020-09-21 v0.56 (under development)**:
     - olevba/mraptor:
         - added detection of trigger _OnConnecting
     - olevba:
@@ -14,6 +14,8 @@ Python-oletools Changelog
         - enabled relaxed mode by default (issues #477, #593)
         - fixed detect_vba_macros to always return VBA code as
           unicode on Python 3 (issues  #455, #477, #587, #593)
+        - replaced option --pcode by --show-pcode and --no-pcode,
+          replaced optparse by argparse (PR #479)
     - oleform: improved form parsing (PR #532)
     - oleobj: "Ole10Native" is now case insensitive (issue #541)
     - clsid: added PDF (issue #552), Microsoft Word Picture (issue #571)
