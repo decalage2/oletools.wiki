@@ -6,6 +6,9 @@ Python-oletools Changelog
         - added detection of trigger _OnConnecting
     - olevba:
         - updated plugin_biff to v0.0.17 to improve Excel 4/XLM macros parsing
+        - added simple analysis of Excel 4/XLM macros in XLSM files (PR #569)
+        - added detection of template injection (PR #569)
+        - added detection of many suspicious keywords (PR #569, see https://www.certego.net/en/news/advanced-vba-macros/)
         - improved MHT detection (PR #532)
         - added --no-xlm option to disable Excel 4/XLM macros parsing (PR #532)
         - fixed bug when decompressing raw chunks in VBA (issue #575)
