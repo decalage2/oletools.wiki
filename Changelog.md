@@ -1,6 +1,13 @@
 Python-oletools Changelog
 =========================
 
+- **2021-03-03 v0.56.1 (in development)**:
+    - olevba:
+        - fixed bug when parsing some malformed files (issue #629)
+    - setup:
+        - avoid installing msoffcrypto-tool when platform is PyPy+Windows (issue #473)
+        - PyPI version is now a wheel package to improve installation and avoid antivirus 
+          false positives due to test files (issues #215, #398)
 - **2020-09-28 v0.56**:
     - olevba/mraptor:
         - added detection of trigger _OnConnecting
