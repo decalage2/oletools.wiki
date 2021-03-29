@@ -4,6 +4,9 @@ Python-oletools Changelog
 - **2021-03-03 v0.56.1 (in development)**:
     - olevba:
         - fixed bug when parsing some malformed files (issue #629)
+    - oleobj:
+        - fixed bug preventing detection of links 'externalReference', 'frame', 
+          'hyperlink' (issue #641, PR #670)
     - setup:
         - avoid installing msoffcrypto-tool when platform is PyPy+Windows (issue #473)
         - PyPI version is now a wheel package to improve installation and avoid antivirus 
