@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2021-03-03 v0.56.1 (in development)**:
+- **2021-04-02 v0.56.1**:
     - olevba:
         - fixed bug when parsing some malformed files (issue #629)
     - oleobj:
