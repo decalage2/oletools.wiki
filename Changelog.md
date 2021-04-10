@@ -1,6 +1,9 @@
 Python-oletools Changelog
 =========================
 
+- **2021-04-11 v0.56.2.dev1**:
+    - clsid:
+        - added Virtual Disk Service Loader - vdsldr.exe (related to MS Office click-to-run issue CVE-2021-27058)
 - **2021-04-02 v0.56.1**:
     - olevba:
         - fixed bug when parsing some malformed files (issue #629)
