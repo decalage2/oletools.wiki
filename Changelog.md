@@ -2,8 +2,10 @@ Python-oletools Changelog
 =========================
 
 - **2021-04-11 v0.56.2.dev1**:
+    - olevba, mraptor:
+        - added detection of Workbook_BeforeClose (issue #518)
     - clsid:
-        - added Virtual Disk Service Loader - vdsldr.exe (related to MS Office click-to-run issue CVE-2021-27058)
+        - added several CLSIDs related to MS Office click-to-run issue CVE-2021-27058
 - **2021-04-02 v0.56.1**:
     - olevba:
         - fixed bug when parsing some malformed files (issue #629)
