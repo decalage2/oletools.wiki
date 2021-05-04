@@ -2,6 +2,8 @@ Python-oletools Changelog
 =========================
 
 - **2021-04-11 v0.56.2.dev1**:
+    - olevba:
+        - updated plugin_biff to v0.0.22 to fix a bug (issues #647, #674)
     - olevba, mraptor:
         - added detection of Workbook_BeforeClose (issue #518)
     - clsid:
