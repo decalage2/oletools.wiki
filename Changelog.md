@@ -1,11 +1,13 @@
 Python-oletools Changelog
 =========================
 
-- **2021-05-06 v0.56.2.dev2**:
+- **2021-05-07 v0.56.2.dev3**:
     - olevba:
         - updated plugin_biff to v0.0.22 to fix a bug (issues #647, #674)
     - olevba, mraptor:
         - added detection of Workbook_BeforeClose (issue #518)
+    - rtfobj:
+        - fixed bug when OLE package class name ends with null characters (issue #507, PR #648)
     - clsid:
         - added several CLSIDs related to MS Office click-to-run issue CVE-2021-27058
         - added checks to ensure that all CLSIDs are uppercase (PR #678) 
