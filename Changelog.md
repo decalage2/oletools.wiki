@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2021-05-07 v0.56.2.dev3**:
+- **2021-05-07 v0.56.2**:
     - olevba:
         - updated plugin_biff to v0.0.22 to fix a bug (issues #647, #674)
     - olevba, mraptor:
