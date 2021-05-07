@@ -4,9 +4,10 @@ How to Download and Install oletools
 Pre-requisites
 --------------
 
-The recommended Python version to run oletools is the latest **Python 3.x** (3.7 for now). 
-Python 2.7 is still supported, but as it will become end of life in 2020 (see https://pythonclock.org/), it is highly
-recommended to switch to Python 3 now.
+The recommended Python version to run oletools is the latest **Python 3.x** (3.9 for now). 
+Python 2.7 is still supported for the moment, even if it reached end of life in 2020 
+(for projects still using Python 2/PyPy 2 such as ViperMonkey).
+It is highly recommended to switch to Python 3 if possible.
 
 Recommended way to Download+Install/Update oletools: pip
 --------------------------------------------------------
