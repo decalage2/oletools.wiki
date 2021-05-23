@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2021-05-22 v0.60.dev2**:
+- **2021-05-23 v0.60.dev2**:
     - ftguess: new tool to identify file formats and containers (issue #680)
     - oleid: (issue #679)
         - each indicator now has a risk level
@@ -9,6 +9,9 @@ Python-oletools Changelog
         - calls olevba+mraptor to detect and analyse VBA+XLM macros 
     - olevba:
         - when XLMMacroDeobfuscator is available, use it to extract and deobfuscate XLM macros
+    - rtfobj:
+        - use ftguess to identify file type of OLE Package (issue #682)
+        - fixed bug in re_executable_extensions
     - crypto: added PowerPoint transparent password '/01Hannes Ruescher/01' (issue #627)
 - **2021-05-07 v0.56.2**:
     - olevba:
