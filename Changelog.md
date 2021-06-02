@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2021-05-23 v0.60.dev2**:
+- **2021-06-02 v0.60**:
     - ftguess: new tool to identify file formats and containers (issue #680)
     - oleid: (issue #679)
         - each indicator now has a risk level
@@ -13,6 +13,7 @@ Python-oletools Changelog
         - use ftguess to identify file type of OLE Package (issue #682)
         - fixed bug in re_executable_extensions
     - crypto: added PowerPoint transparent password '/01Hannes Ruescher/01' (issue #627)
+    - setup: XLMMacroDeobfuscator, xlrd2 and pyxlsb2 added as optional dependencies 
 - **2021-05-07 v0.56.2**:
     - olevba:
         - updated plugin_biff to v0.0.22 to fix a bug (issues #647, #674)
