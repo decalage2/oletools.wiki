@@ -1,8 +1,9 @@
 Python-oletools Changelog
 =========================
 
-- **2021-06-16 v0.60.1.dev1**:
+- **2021-10-12 v0.60.1.dev3**:
     - oleid: fixed OleID init issue (issue #695, PR #696)
+    - oleobj: added simple detection of CVE-2021-40444 initial stage
     - rtfobj: fixed code to find URLs in OLE2Link objects for Py3 (issue #692)
 - **2021-06-02 v0.60**:
     - ftguess: new tool to identify file formats and containers (issue #680)
