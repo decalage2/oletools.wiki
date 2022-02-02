@@ -93,10 +93,10 @@ tested.
 <td><p>Excel 2007+ Binary</p>
 <p>(XLSB)</p></td>
 <td>X</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
 <td></td>
 <td>X</td>
 <td>X</td>
