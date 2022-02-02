@@ -2,8 +2,8 @@
 
 This table shows the various techniques that can be used in malicious
 documents to trigger code execution, and the file formats in which they
-can be embedded. The last column suggests tools that can detect and
-analyse each technique.
+can be embedded. The last row suggests tools that can detect and analyse
+each technique.
 
 This is work in progress, not all combinations have been thoroughly
 tested.
@@ -190,7 +190,7 @@ tested.
 <td></td>
 </tr>
 <tr class="even">
-<td>Tools</td>
+<td><strong>Tools</strong></td>
 <td><p><a href="https://github.com/decalage2/oletools/wiki/olevba">olevba</a></p>
 <p><a href="https://github.com/decalage2/oletools/wiki/mraptor">mraptor</a></p>
 <p><a href="https://github.com/decalage2/ViperMonkey">ViperMonkey</a></p>
