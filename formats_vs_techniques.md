@@ -232,7 +232,7 @@ tested.
 <p><a href="https://blog.didierstevens.com/programs/oledump-py/">oledump</a></p></td>
 <td><p><a href="https://github.com/decalage2/oletools/wiki/olevba">olevba</a></p>
 <p><a href="https://blog.didierstevens.com/programs/oledump-py/">oledump</a></p>
-<p><a href="https://github.com/DissectMalware/XLMMacroDeobfuscator">XLMMacroDeobfuscator</a></p></td>
+<p><a href="https://github.com/DissectMalware/XLMMacroDeobfuscator">XLMMacro Deobfuscator</a></p></td>
 <td><a href="https://github.com/decalage2/oletools/wiki/msodde">msodde</a></td>
 <td><p><a href="https://github.com/decalage2/oletools/wiki/oleobj">oleobj</a></p>
 <p><a href="https://github.com/decalage2/oletools/wiki/rtfobj">rtfobj</a></p></td>
