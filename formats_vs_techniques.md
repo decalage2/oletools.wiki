@@ -15,8 +15,7 @@ tested.
 <th><strong>VBA Macros</strong></th>
 <th><strong>Excel 4 / XLM Macros</strong></th>
 <th><strong>DDE</strong></th>
-<th><p><strong>OLE Objects</strong></p>
-<p>(ex : CVE-2017-11882, CVE-2018-0802, CVE-2017-0199)</p></th>
+<th><strong>OLE Objects</strong></th>
 <th><strong>Package OLE Objects</strong></th>
 <th><p><strong>Remote Template</strong></p>
 <p>(<a href="https://attack.mitre.org/techniques/T1221/">T1221</a>)</p></th>
