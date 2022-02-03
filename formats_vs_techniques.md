@@ -15,9 +15,11 @@ tested.
 <th><strong>VBA Macros</strong></th>
 <th><strong>Excel 4 / XLM Macros</strong></th>
 <th><strong>DDE</strong></th>
-<th><strong>OLE Objects</strong></th>
+<th><p><strong>OLE Objects</strong></p>
+<p>(ex : CVE-2017-11882, CVE-2018-0802, CVE-2017-0199)</p></th>
 <th><strong>Package OLE Objects</strong></th>
-<th><strong>Remote Template</strong></th>
+<th><p><strong>Remote Template</strong></p>
+<p>(<a href="https://attack.mitre.org/techniques/T1221/">T1221</a>)</p></th>
 <th><strong>Remote OLE object</strong></th>
 <th><strong>customUI (remote macro)</strong></th>
 </tr>
@@ -102,10 +104,10 @@ tested.
 <td>X</td>
 </tr>
 <tr class="even">
-<td>RTF</td>
-<td></td>
-<td></td>
+<td>PowerPoint 97-2003 (PPT)</td>
 <td>X</td>
+<td></td>
+<td></td>
 <td>X</td>
 <td>X</td>
 <td></td>
@@ -113,6 +115,39 @@ tested.
 <td></td>
 </tr>
 <tr class="odd">
+<td>PowerPoint 2007+ (PPTX)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>X</td>
+<td></td>
+<td>X</td>
+<td>X</td>
+</tr>
+<tr class="even">
+<td>PowerPoint 2007+ macro-enabled (PPTM)</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>X</td>
+<td></td>
+<td>X</td>
+<td>X</td>
+</tr>
+<tr class="odd">
+<td>RTF</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td></td>
+</tr>
+<tr class="even">
 <td>CSV</td>
 <td></td>
 <td></td>
@@ -123,7 +158,7 @@ tested.
 <td></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>SLK</td>
 <td></td>
 <td>X</td>
@@ -134,40 +169,40 @@ tested.
 <td></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>MHT</td>
 <td>X</td>
 <td></td>
 <td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Word 2003 XML</td>
 <td>X</td>
-<td></td>
 <td>X</td>
-<td>?</td>
-<td>?</td>
 <td>?</td>
 <td>?</td>
 <td></td>
 </tr>
 <tr class="odd">
+<td>Word 2003 XML</td>
+<td>X</td>
+<td></td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>?</td>
+<td></td>
+</tr>
+<tr class="even">
 <td>Word 2016 XML</td>
 <td>X</td>
 <td></td>
 <td>X</td>
-<td>?</td>
-<td>?</td>
+<td>X</td>
+<td>X</td>
 <td>?</td>
 <td>?</td>
 <td>?</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Publisher (PUB)</td>
 <td>X</td>
 <td></td>
@@ -178,7 +213,7 @@ tested.
 <td></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Visio (VSDX)</td>
 <td>X</td>
 <td></td>
@@ -189,7 +224,7 @@ tested.
 <td></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><strong>Tools</strong></td>
 <td><p><a href="https://github.com/decalage2/oletools/wiki/olevba">olevba</a></p>
 <p><a href="https://github.com/decalage2/oletools/wiki/mraptor">mraptor</a></p>
