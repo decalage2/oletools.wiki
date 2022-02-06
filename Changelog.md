@@ -1,9 +1,12 @@
 Python-oletools Changelog
 =========================
 
-- **2021-10-12 v0.60.1.dev4**:
+- **2022-02-06 v0.60.1.dev6**:
+    - olevba: fixed a bug when calling XLMMacroDeobfuscator (PR #737) 
     - oleid: fixed OleID init issue (issue #695, PR #696)
-    - oleobj: added simple detection of CVE-2021-40444 initial stage
+    - oleobj: 
+      - added simple detection of CVE-2021-40444 initial stage
+      - added detection for customUI onLoad
     - rtfobj: fixed code to find URLs in OLE2Link objects for Py3 (issue #692)
     - ftguess: 
       - added PowerPoint and XPS formats (PR #716)
