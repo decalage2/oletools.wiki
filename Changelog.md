@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2022-02-06 v0.60.1.dev6**:
+- **2022-03-29 v0.60.1.dev7**:
     - olevba: fixed a bug when calling XLMMacroDeobfuscator (PR #737) 
     - oleid: fixed OleID init issue (issue #695, PR #696)
     - oleobj: 
@@ -11,6 +11,7 @@ Python-oletools Changelog
     - ftguess: 
       - added PowerPoint and XPS formats (PR #716)
       - fixed issue with XPS and malformed documents (issue #711)
+    - improved logging with common module log_helper (PR #449)
 - **2021-06-02 v0.60**:
     - ftguess: new tool to identify file formats and containers (issue #680)
     - oleid: (issue #679)
