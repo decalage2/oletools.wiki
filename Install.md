@@ -17,8 +17,14 @@ system, either upgrade Python or see https://pip.pypa.io/en/stable/installing/
 
 ### Linux, Mac OSX, Unix
 
-To download and install/update the latest release version of oletools,
+To download and install/update the latest release version of oletools with all its dependencies,
 run the following command in a shell:
+
+```text
+sudo -H pip install -U oletools[full]
+```
+The keyword `[full]` means that all optional dependencies will be installed, such as XLMMacroDeobfuscator.
+If you prefer a lighter version without optional dependencies, use the following command instead:
 
 ```text
 sudo -H pip install -U oletools
@@ -31,8 +37,14 @@ in /usr/local/bin to run all the oletools from any directory.
 
 ### Windows
 
-To download and install/update the latest release version of oletools,
+To download and install/update the latest release version of oletools with all its dependencies,
 run the following command in a cmd window:
+
+```text
+pip install -U oletools[full]
+```
+The keyword `[full]` means that all optional dependencies will be installed, such as XLMMacroDeobfuscator.
+If you prefer a lighter version without optional dependencies, use the following command instead:
 
 ```text
 pip install -U oletools
@@ -63,6 +75,8 @@ you may also use pip:
 ```text
 sudo -H pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
+Note that it will install oletools without optional dependencies such as XLMMacroDeobfuscator,
+so you may need to install them separately.
 
 Replace `pip` by `pip3` or `pip2` to install on a specific Python version.
 
@@ -71,6 +85,8 @@ Replace `pip` by `pip3` or `pip2` to install on a specific Python version.
 ```text
 pip install -U https://github.com/decalage2/oletools/archive/master.zip
 ```
+Note that it will install oletools without optional dependencies such as XLMMacroDeobfuscator,
+so you may need to install them separately.
 
 Replace `pip` by `pip3` or `pip2` to install on a specific Python version.
 

@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2022-04-07 v0.60.1.dev8**:
+- **2022-05-09 v0.60.1**:
     - olevba: 
       - fixed a bug when calling XLMMacroDeobfuscator (PR #737)
       - removed keyword "sample" causing false positives
