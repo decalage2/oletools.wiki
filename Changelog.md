@@ -1,6 +1,9 @@
 Python-oletools Changelog
 =========================
 
+- **2022-11-27 v0.60.2dev1**:
+    - olevba: 
+      - fixed a bug in open_slk (issue #797, PR #769)
 - **2022-05-09 v0.60.1**:
     - olevba: 
       - fixed a bug when calling XLMMacroDeobfuscator (PR #737)
