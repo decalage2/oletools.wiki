@@ -1,9 +1,10 @@
 Python-oletools Changelog
 =========================
 
-- **2023-01-04 v0.60.2dev2**:
+- **2023-01-06 v0.60.2dev2**:
     - olevba: 
       - fixed a bug in open_slk (issue #797, PR #769)
+    - oleobj: fixed SyntaxWarning (PR #774)
     - clsid: added MSI CLSIDs
 - **2022-05-09 v0.60.1**:
     - olevba: 
