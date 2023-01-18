@@ -6,7 +6,7 @@ Python-oletools Changelog
       - fixed a bug in open_slk (issue #797, PR #769)
     - oleobj: fixed SyntaxWarning (PR #774)
     - clsid: added MSI CLSIDs
-    - ftguess: added MSI format
+    - ftguess: added MSI and OneNote formats
 - **2022-05-09 v0.60.1**:
     - olevba: 
       - fixed a bug when calling XLMMacroDeobfuscator (PR #737)
