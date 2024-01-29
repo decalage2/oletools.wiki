@@ -1,9 +1,10 @@
 Python-oletools Changelog
 =========================
 
-- **2023-02-01 v0.60.2dev4**:
+- **2024-01-29 v0.60.2dev5**:
     - olevba: 
       - fixed a bug in open_slk (issue #797, PR #769)
+      - fixed a bug due to new PROJECTCOMPATVERSION record in dir stream (PR #723)
     - oleobj: fixed SyntaxWarning (PR #774)
     - clsid: added MSI CLSIDs
     - ftguess: added MSI, PNG and OneNote formats
