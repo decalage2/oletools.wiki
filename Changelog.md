@@ -4,7 +4,7 @@ Python-oletools Changelog
 - **2024-01-29 v0.60.2dev5**:
     - olevba: 
       - fixed a bug in open_slk (issue #797, PR #769)
-      - fixed a bug due to new PROJECTCOMPATVERSION record in dir stream (PR #723, issue #808)
+      - fixed a bug due to new PROJECTCOMPATVERSION record in dir stream (PR #723, issues #700, #701, #725, #791, #808, #811, #833)
     - oleobj: fixed SyntaxWarning (PR #774)
     - clsid: added CLSIDs for MSI, Zed
     - ftguess: added MSI, PNG and OneNote formats
