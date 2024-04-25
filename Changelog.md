@@ -1,13 +1,14 @@
 Python-oletools Changelog
 =========================
 
-- **2024-01-29 v0.60.2dev5**:
+- **2024-04-25 v0.60.2dev5**:
     - olevba: 
       - fixed a bug in open_slk (issue #797, PR #769)
       - fixed a bug due to new PROJECTCOMPATVERSION record in dir stream (PR #723, issues #700, #701, #725, #791, #808, #811, #833)
     - oleobj: fixed SyntaxWarning (PR #774)
     - clsid: added CLSIDs for MSI, Zed
     - ftguess: added MSI, PNG and OneNote formats
+    - setup/requirements: allow pyparsing 3 to solve install issues (PR #812, issue #762)
 - **2022-05-09 v0.60.1**:
     - olevba: 
       - fixed a bug when calling XLMMacroDeobfuscator (PR #737)
