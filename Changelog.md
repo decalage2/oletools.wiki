@@ -1,7 +1,7 @@
 Python-oletools Changelog
 =========================
 
-- **2024-05-28 v0.60.2dev5**:
+- **2024-06-10 v0.60.2dev6**:
     - olevba: 
       - fixed a bug in open_slk (issue #797, PR #769)
       - fixed a bug due to new PROJECTCOMPATVERSION record in dir stream (PR #723, issues #700, #701, #725, #791, #808, #811, #833)
@@ -9,6 +9,7 @@ Python-oletools Changelog
     - rtfobj: fixed SyntaxError with Python 3.12 (PR #854)
     - clsid: added CLSIDs for MSI, Zed
     - ftguess: added MSI, PNG and OneNote formats
+    - pyxswf: fixed python 3.12 compatibility (PR #841, issue #813)
     - setup/requirements: allow pyparsing 3 to solve install issues (PR #812, issue #762)
 - **2022-05-09 v0.60.1**:
     - olevba: 
