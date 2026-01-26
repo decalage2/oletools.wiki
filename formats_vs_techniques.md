@@ -1,6 +1,6 @@
-# File formats, Techniques and Tools
+# File formats, Attack Techniques and Tools
 
-This table shows the various techniques that can be used in malicious
+This table shows the various attack techniques that can be used in malicious
 documents to trigger code execution, and the file formats in which they
 can be embedded. The last row suggests tools that can detect and analyse
 each technique.
@@ -281,11 +281,17 @@ execute any action on the system such as dropping a file, executing a
 command, calling any DLL or ActiveX object. In practice, a VBA macro is
 just as powerful as any EXE.
 
-More info: <https://decalage.info/en/bheu2019>
+More info: <https://decalage.info/bheu2019>
 
-In 2022, Microsoft plans to disable VBA macros in files coming from the
-Internet, starting with Office365:
-<https://techcommunity.microsoft.com/t5/microsoft-365-blog/helping-users-stay-safe-blocking-internet-macros-by-default-in/ba-p/3071805>
+Since 2023, MS Office applications fully block VBA macros when a file 
+is marked as coming from the Internet (e.g. downloaded or attached to an email,
+which adds the "Mark of the Web" aka MOTW to the file).
+As a result, this technique is much less used by attackers than it used to be.
+
+However, there are still some cases when VBA macros can run, e.g. when
+the attacker manages to access an email account in a company or a
+SharePoint server, or when the user can be convinced to copy the file
+in a trusted location.
 
 ### Excel 4 / XLM Macros
 
@@ -313,8 +319,7 @@ Excel, it has been found that it was possible to abuse DDE to launch any
 command. It is even possible to trigger code execution in Excel from a
 simple CSV file, by embedding specific formulas.
 
-Some
-    references:
+Some references:
 
   - <https://www.contextis.com/us/blog/comma-separated-vulnerabilities>
 
@@ -344,16 +349,54 @@ malformed Equation OLE objects into Word and RTF documents.
 
 ### OLE Package objects
 
-TODO
+A Package object is a specific type of OLE object that can be used to
+store any kind of file in a document. It can be simply created by
+dragging and dropping a file in Word or Excel, for example.
+When the user double-clicks on the Package object in a document, the
+file is extracted into a temporary directory and opened (after user
+confirmation), which can lead to malicious code execution.
 
-### Remote Template
+Since 2020 MS Office applications can detect executable files and refuse
+to open them, so this technique is almost never used anymore. However, it 
+may happen that new file formats could be used to bypass that
+filter.
 
-TODO (T1221)
+### Remote Template - Attached Template
+
+This technique cannot trigger code execution by itself, but it is often used
+to send a first innocuous document by email, which contains a link to a template file
+from the Internet. The template file is then automatically downloaded and 
+opened, and it may contain a malicious payload such as VBA macros or an
+exploit. 
+
+This technique is described in MITRE ATT&CK as [Template Injection (T1221)](https://attack.mitre.org/techniques/T1221/).
 
 ### Remote OLE object 
 
-TODO
+Instead of embedding an OLE object inside a document, it is possible 
+to provide a URL where the OLE object is located. When the document is
+opened and the object is activated, MS Office attempts to download the OLE object.
+
+Since MS Office uses the old Internet Explorer engine instead of Edge to
+download remote objects, this feature has been abused to trigger vulnerabilities
+such as CVE-2021-40444 and CVE-2022-30190 (Follina).
 
 ### customUI (remote macro)
 
-TODO
+CustomUI is not a code execution technique by itself, but an alternative way
+to trigger a VBA macro from a remote file.
+
+### VSTO/WLL/XLL/COM Add-ins
+
+Those add-ins are specific DLL files that can be attached to a document,
+and which may execute malicious code if the user accepts to install them.
+They can be provided as additional files together with the document,
+or downloaded remotely from a URL inserted in the document.
+
+### VBA Add-ins
+
+Those add-ins are similar to documents containing VBA macros, meant to add
+custom features to Excel or PowerPoint.
+Excel VBA add-ins have the extension ".xlam" or ".xla", while PowerPoint
+VBA add-ins have the extension ".ppam" or ".ppa".
+
