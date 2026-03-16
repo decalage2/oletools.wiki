@@ -1,10 +1,11 @@
 Python-oletools Changelog
 =========================
 
-- **2025-05-22 v0.60.3**:
+- **2026-01-26 v0.60.3 (development version)**:
     - olevba: 
       - fixed a security issue in the CLI display when ANSI escape codes are present (PR #873)
       - encrypted files: password is now reported in the logs, added --decrypted_dir option (PR #842)
+    - clsid: added CLSID related to CVE-2026-21509
 - **2024-07-02 v0.60.2**:
     - olevba: 
       - fixed a bug in open_slk (issue #797, PR #769)

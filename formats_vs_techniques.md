@@ -347,6 +347,9 @@ the vulnerability
 in the MS Equation Editor has been actively exploited by embedding
 malformed Equation OLE objects into Word and RTF documents.
 
+Another more recent example is the vulnerability [CVE-2026-21509](https://decalage.info/CVE-2026-21509/),
+which has been exploited using `Shell.Explorer.1` OLE objects from RTF documents.
+
 ### OLE Package objects
 
 A Package object is a specific type of OLE object that can be used to
