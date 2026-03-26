@@ -41,6 +41,7 @@ python-oletools documentation
 - [[Install]]
 - [[Contribute]], Suggest Improvements or Report Issues
 - Tools:
+	- [[ftguess]]
 	- [[mraptor]]
 	- [[msodde]]
 	- [[olebrowse]]

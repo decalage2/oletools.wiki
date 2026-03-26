@@ -46,6 +46,7 @@ Tools in python-oletools:
 
 ### Tools to analyze the structure of OLE files 
 
+- **[[ftguess]]**: to identify precisely the file type of a file from its content.
 - **[[olebrowse]]**: A simple GUI to browse OLE files (e.g. MS Word, Excel, Powerpoint documents), to
   view and extract individual data streams.
 - **[[olemeta]]**: to extract all standard properties (metadata) from OLE files.
@@ -64,6 +65,7 @@ python-oletools documentation
 - [[Install]]
 - [[Contribute]], Suggest Improvements or Report Issues
 - Tools:
+	- [[ftguess]]
 	- [[mraptor]]
 	- [[msodde]]
 	- [[olebrowse]]
